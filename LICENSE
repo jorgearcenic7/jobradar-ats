@@ -1,29 +1,60 @@
-JobRadar ATS — Aviso sobre el contenido propio
+Jorge Arce Nicolás Attribution License 1.0
 
-Copyright (c) 2026 Jorge Arce Nicolás. Todos los derechos reservados.
+Copyright (c) Jorge Arce Nicolás
 
-Este aviso se aplica exclusivamente al código, documentación y recursos originales
-de JobRadar ATS cuyos derechos correspondan a su titular. La publicación del
-repositorio permite consultar el proyecto, pero no concede una licencia general
-para reutilizar, reproducir, modificar, redistribuir, sublicenciar o comercializar
-ese contenido propio. Esas actuaciones requieren autorización expresa del titular,
-salvo los derechos y excepciones que reconozca la normativa aplicable.
+1. Scope
 
-Se respetan los derechos de visualización y fork derivados de los términos de
-GitHub. La disponibilidad pública del repositorio no implica la concesión de una
-licencia open source ni una autorización general de explotación comercial.
+This license applies to original software and accompanying documentation
+for which Jorge Arce Nicolás holds the relevant rights ("Software"). It
+takes effect only upon adoption by the copyright holder in the original
+project's default branch or an official release. A proposed change alone
+does not grant permission.
 
-Componentes de terceros
+Other contributors' work, third-party components, datasets, fonts, logos
+and trademarks are outside this grant. Their own terms and notices remain
+in effect. This license does not revoke earlier grants or limit rights
+available independently under applicable law.
 
-Este aviso no sustituye, restringe ni modifica las licencias o permisos de los
-componentes de terceros. Las partes procedentes de la plantilla Expo siguen
-sujetas a su licencia MIT, cuyo texto y aviso de copyright se conservan íntegros
-en LICENSES/Expo-MIT.txt. Las dependencias, tipografías y demás recursos de
-terceros mantienen sus propias licencias, avisos y condiciones, descritos en
-THIRD_PARTY_NOTICES.md y en sus distribuciones originales.
+2. Permission
 
-Este aviso no revoca permisos válidamente concedidos en versiones anteriores ni
-limita derechos que otras licencias aplicables ya otorguen sobre sus componentes.
+Subject to the conditions below, you may use, copy, modify, combine,
+publish, distribute, sublicense and sell the Software worldwide, without
+charge, for any purpose, including commercial use and hosted services.
+You may keep your own code and modifications private.
 
-Para solicitar autorización sobre contenido propio:
-jorgearcenic7@gmail.com
+3. Notices
+
+Include this license and the copyright notice with all copies or
+substantial portions of the Software, including modified versions.
+For binary distributions you may include them in accompanying legal
+notices or documentation. Sublicenses must preserve these conditions
+for the covered Software.
+
+4. Visible credit
+
+If you use the Software or a substantial part of it, modified or not,
+for commercial purposes or as part of an application, website, product
+or service, you must display the following credit to its users, including
+internal users, whether or not you distribute the Software:
+
+    Includes software by Jorge Arce Nicolás
+    https://github.com/jorgearcenic7
+
+You may translate the wording, keeping the name and profile link intact.
+Display the credit legibly in an easily accessible About, Credits or
+Legal Notices section, or an equivalent location. For a hosted service
+(including SaaS), this must be accessible from the service itself.
+For software without a user interface, include the credit in the help
+output or documentation made available to users or operators. For purely
+internal commercial use without an end-user product, include it in the
+internal documentation available to the team using the Software.
+
+No splash screen, advertising placement or public disclosure of internal
+projects is required. Attribution does not imply endorsement.
+
+5. Disclaimer
+
+The Software is provided as is, without warranties of any kind, including
+merchantability, fitness for a particular purpose and non-infringement.
+To the extent permitted by law, the copyright holder is not liable for
+claims or damages arising from use of the Software.
