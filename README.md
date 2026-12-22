@@ -89,7 +89,7 @@ Usa siempre datos ficticios. Las pruebas están en `__tests__/` y sus utilidades
 
 Para errores funcionales, describe cómo reproducirlos con un CV y una oferta ficticios. Para cambios de código, plantea un alcance concreto y aporta las verificaciones anteriores. No incluyas documentos reales, credenciales ni datos personales en issues, pull requests, capturas o logs. Consulta las convenciones del proyecto en [AGENTS.md](AGENTS.md) y [CLAUDE.md](CLAUDE.md).
 
-Los posibles fallos de seguridad se comunican **en privado** según [SECURITY.md](SECURITY.md). El código es público para su consulta, con derechos reservados sobre el contenido propio; antes de reutilizarlo o aportar código, revisa [LICENSE](LICENSE) y acuerda con el responsable los permisos que correspondan.
+Los posibles fallos de seguridad se comunican **en privado** según [SECURITY.md](SECURITY.md). Para reutilizar el código, consulta la [licencia y las atribuciones](#licencia-y-atribuciones).
 
 ## Límites y siguientes pasos
 
@@ -99,6 +99,6 @@ La importación de PDF/DOCX está disponible en la web; en las plataformas nativ
 
 ## Licencia y atribuciones
 
-**Código público, con derechos reservados sobre el contenido propio.** Por decisión del propietario, JobRadar no concede por ahora permisos generales de reutilización, modificación, redistribución o comercialización de su código propio. No se presenta como un proyecto con licencia open source. Consulta [LICENSE](LICENSE) para el alcance, las excepciones legales y los derechos derivados de los términos de GitHub.
+La [licencia de atribución de Jorge Arce Nicolás](LICENSE) permite usar, modificar y comercializar su código. Si se usa con fines comerciales o se integra en una aplicación, web, producto o servicio, incluidos los servicios SaaS, debe mostrarse un crédito visible con su nombre y [perfil de GitHub](https://github.com/jorgearcenic7). Consulta la sección 4 para conocer los formatos admitidos.
 
 Las dependencias y recursos de terceros conservan sus licencias y permisos. La MIT heredada de Expo se conserva íntegra en [LICENSES/Expo-MIT.txt](LICENSES/Expo-MIT.txt), y los demás avisos se describen en [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Esta política no revoca permisos válidamente concedidos con anterioridad.
