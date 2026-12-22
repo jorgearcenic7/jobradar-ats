@@ -1,6 +1,6 @@
 # Avisos y licencias de terceros
 
-El aviso de derechos reservados de [LICENSE](LICENSE) solo se aplica al contenido propio de JobRadar ATS. **No restringe las licencias ni los permisos de los componentes de terceros**, que conservan sus titulares, textos, condiciones y exenciones de responsabilidad. Tampoco revoca permisos válidamente concedidos con anterioridad.
+La [licencia de atribución](LICENSE) solo se aplica al contenido propio de JobRadar ATS. **No restringe las licencias ni los permisos de los componentes de terceros**, que conservan sus titulares, textos, condiciones y exenciones de responsabilidad. Tampoco revoca permisos válidamente concedidos con anterioridad.
 
 ## Plantilla Expo
 
@@ -25,4 +25,4 @@ Este resumen no sustituye los textos completos de las licencias ni enumera exhau
 
 Al redistribuir componentes, fuentes, modelos o compilaciones que los incluyan, deben conservarse y acompañarse los textos de licencia, avisos de copyright, archivos `NOTICE` y demás atribuciones exigidas por sus respectivas licencias. El aviso del código propio no permite omitir esas obligaciones ni restringir los derechos que las licencias de terceros conceden.
 
-El valor `UNLICENSED` en los metadatos npm se refiere al paquete propio de JobRadar y no cambia la licencia de sus dependencias. No es la licencia de dominio público «Unlicense». Para cualquier permiso sobre contenido propio, consultar [LICENSE](LICENSE).
+El valor `SEE LICENSE IN LICENSE` de los metadatos npm remite a la [licencia del código propio](LICENSE). Las dependencias mantienen sus propias licencias.
